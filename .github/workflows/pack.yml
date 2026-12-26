@@ -1,0 +1,20 @@
+name: Zip du pack de textures
+on:
+  push:
+    branches: [main]
+    paths: ['pack-textures/Agoge/**', '.github/workflows/pack.yml']
+permissions:
+  contents: write
+concurrency: pack
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      # pack.mcmeta doit etre a la racine du zip.
+      - run: cd pack-textures/Agoge && test -f pack.mcmeta && zip -qr "$GITHUB_WORKSPACE/Agoge.zip" .
+      - run: |
+          gh release view pack >/dev/null 2>&1 || gh release create pack --title "Pack de textures Agoge" --notes "Pour Minecraft Java 26.3. Placer Agoge.zip dans .minecraft/resourcepacks, sans le décompresser."
+          gh release upload pack Agoge.zip --clobber

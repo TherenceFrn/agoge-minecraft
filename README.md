@@ -27,7 +27,7 @@ gamerule minecraft:spawn_phantoms false
 - **Vue dégagée** : feu, bouclier et totem abaissés, citrouille sans masque, givre, pluie et neige discrets, herbes courtes, verre sans traces, sons du portail, de la pluie et des Ghasts moins forts
 - **Repères** : cultures mûres, ruches pleines, minerais, blocs infestés, puissance de la redstone, outils presque cassés
 
-À copier dans `.minecraft/resourcepacks/`. Avec OptiFine, les vitres ne sont plus connectées : ses textures ne sont pas redistribuées ici. Les scripts `1` à `3` montrent comment le pack a été construit à partir des fichiers du jeu.
+**[Télécharger Agoge.zip](https://github.com/TherenceFrn/agoge-minecraft/releases/download/pack/Agoge.zip)**, puis le placer dans `.minecraft/resourcepacks/` sans le décompresser. Avec OptiFine, les vitres ne sont plus connectées : ses textures ne sont pas redistribuées ici. Les scripts `1` à `3` montrent comment le pack a été construit à partir des fichiers du jeu.
 
 ## Serveur (`serveur/`)
 Paper dans un conteneur Podman (Quadlet), avec une sauvegarde toutes les heures, gardée 7 jours. Remplacer `WHITELIST`, `UID` et `GID` avant usage. `EULA=TRUE` vaut acceptation du [contrat Minecraft](https://aka.ms/MinecraftEULA).
