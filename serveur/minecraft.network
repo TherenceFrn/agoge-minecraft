@@ -1,0 +1,8 @@
+[Unit]
+Description=Reseau de Minecraft, separe des autres conteneurs
+
+[Network]
+NetworkName=minecraft
+Subnet=10.89.0.0/24
+# ufw bloque le DNS interne de Podman : utiliser celui du serveur.
+DisableDNS=true

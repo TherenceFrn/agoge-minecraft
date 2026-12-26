@@ -1,0 +1,8 @@
+[Unit]
+Description=Sauvegarde Minecraft
+
+[Service]
+Type=oneshot
+ExecStart=/srv/minecraft/bin/backup.sh
+Nice=10
+IOSchedulingClass=idle

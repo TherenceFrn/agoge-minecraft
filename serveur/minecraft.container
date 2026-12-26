@@ -1,0 +1,29 @@
+[Unit]
+Description=Minecraft Java (Paper), play.agoge.fr
+After=network-online.target
+Wants=network-online.target
+
+[Container]
+ContainerName=minecraft
+Image=docker.io/itzg/minecraft-server:java25
+Network=minecraft.network
+PublishPort=0.0.0.0:25565:25565
+Volume=/srv/minecraft/data:/data
+Environment=EULA=TRUE TYPE=PAPER VERSION=26.3 MEMORY=2560M
+# Utilisateur dedie : l'uid 1000 par defaut de l'image serait celui d un compte du serveur.
+Environment=UID=990 GID=982
+Environment=DIFFICULTY=normal
+Environment=SEED=3740592994916686224
+EnvironmentFile=/srv/minecraft/motd.env
+Environment=ENFORCE_WHITELIST=TRUE WHITELIST=Joueur1,Joueur2
+PodmanArgs=--memory=3584m --cpus=2 --stop-timeout=60
+
+[Service]
+# Interdit a Minecraft de joindre le reseau des autres conteneurs (10.88.0.0/16). Sans cette regle, il ne demarre pas.
+ExecStartPre=/bin/sh -c "iptables -t mangle -C FORWARD -s 10.89.0.0/24 -d 10.88.0.0/16 -j DROP 2>/dev/null || iptables -t mangle -A FORWARD -s 10.89.0.0/24 -d 10.88.0.0/16 -j DROP"
+Restart=always
+TimeoutStartSec=600
+TimeoutStopSec=90
+
+[Install]
+WantedBy=multi-user.target

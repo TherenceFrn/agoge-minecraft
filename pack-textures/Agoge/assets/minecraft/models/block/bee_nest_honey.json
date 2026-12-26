@@ -1,0 +1,119 @@
+{
+ "parent": "minecraft:block/orientable_with_bottom",
+ "textures": {
+  "bottom": "minecraft:block/bee_nest_bottom",
+  "front": "minecraft:block/bee_nest_front_honey",
+  "particle": "minecraft:block/bee_nest_side",
+  "side": "minecraft:block/bee_nest_side",
+  "top": "minecraft:block/bee_nest_top",
+  "mark": "minecraft:block/agoge_mature"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#down",
+     "cullface": "down"
+    },
+    "up": {
+     "texture": "#up",
+     "cullface": "up"
+    },
+    "north": {
+     "texture": "#north",
+     "cullface": "north"
+    },
+    "south": {
+     "texture": "#south",
+     "cullface": "south"
+    },
+    "west": {
+     "texture": "#west",
+     "cullface": "west"
+    },
+    "east": {
+     "texture": "#east",
+     "cullface": "east"
+    }
+   }
+  },
+  {
+   "from": [
+    6,
+    17,
+    8
+   ],
+   "to": [
+    10,
+    21,
+    8
+   ],
+   "shade_direction_override": "up",
+   "light_emission": 12,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      5,
+      5
+     ],
+     "texture": "#mark"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      5,
+      5
+     ],
+     "texture": "#mark"
+    }
+   }
+  },
+  {
+   "from": [
+    8,
+    17,
+    6
+   ],
+   "to": [
+    8,
+    21,
+    10
+   ],
+   "shade_direction_override": "up",
+   "light_emission": 12,
+   "faces": {
+    "east": {
+     "uv": [
+      0,
+      0,
+      5,
+      5
+     ],
+     "texture": "#mark"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      5,
+      5
+     ],
+     "texture": "#mark"
+    }
+   }
+  }
+ ]
+}

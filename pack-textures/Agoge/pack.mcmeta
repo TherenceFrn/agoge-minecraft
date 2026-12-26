@@ -1,0 +1,16 @@
+{
+  "pack": {
+    "min_format": 97,
+    "max_format": 97,
+    "description": [
+      {
+        "text": "Vue dégagée\n",
+        "color": "gold"
+      },
+      {
+        "text": "Repères de survie",
+        "color": "gray"
+      }
+    ]
+  }
+}

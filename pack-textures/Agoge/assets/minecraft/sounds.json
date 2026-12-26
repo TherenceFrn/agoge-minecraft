@@ -1,0 +1,172 @@
+{
+ "block.portal.ambient": {
+  "sounds": [
+   {
+    "attenuation_distance": 10,
+    "name": "portal/portal",
+    "volume": 0.35
+   }
+  ],
+  "subtitle": "subtitles.block.portal.ambient",
+  "replace": true
+ },
+ "block.portal.travel": {
+  "sounds": [
+   {
+    "name": "portal/travel",
+    "volume": 0.35
+   }
+  ],
+  "subtitle": "subtitles.block.portal.travel",
+  "replace": true
+ },
+ "block.portal.trigger": {
+  "sounds": [
+   {
+    "name": "portal/trigger",
+    "volume": 0.35
+   }
+  ],
+  "subtitle": "subtitles.block.portal.trigger",
+  "replace": true
+ },
+ "entity.ghast.ambient": {
+  "sounds": [
+   {
+    "name": "mob/ghast/moan1",
+    "volume": 0.35
+   },
+   {
+    "name": "mob/ghast/moan2",
+    "volume": 0.35
+   },
+   {
+    "name": "mob/ghast/moan3",
+    "volume": 0.35
+   },
+   {
+    "name": "mob/ghast/moan4",
+    "volume": 0.35
+   },
+   {
+    "name": "mob/ghast/moan5",
+    "volume": 0.35
+   },
+   {
+    "name": "mob/ghast/moan6",
+    "volume": 0.35
+   },
+   {
+    "name": "mob/ghast/moan7",
+    "volume": 0.35
+   }
+  ],
+  "subtitle": "subtitles.entity.ghast.ambient",
+  "replace": true
+ },
+ "entity.ghast.hurt": {
+  "sounds": [
+   {
+    "name": "mob/ghast/scream1",
+    "volume": 0.35
+   },
+   {
+    "name": "mob/ghast/scream2",
+    "volume": 0.35
+   },
+   {
+    "name": "mob/ghast/scream3",
+    "volume": 0.35
+   },
+   {
+    "name": "mob/ghast/scream4",
+    "volume": 0.35
+   },
+   {
+    "name": "mob/ghast/scream5",
+    "volume": 0.35
+   }
+  ],
+  "subtitle": "subtitles.entity.ghast.hurt",
+  "replace": true
+ },
+ "entity.ghast.death": {
+  "sounds": [
+   {
+    "name": "mob/ghast/death",
+    "volume": 0.35
+   }
+  ],
+  "subtitle": "subtitles.entity.ghast.death",
+  "replace": true
+ },
+ "entity.ghast.scream": {
+  "sounds": [
+   {
+    "name": "mob/ghast/affectionate_scream",
+    "volume": 0.35
+   }
+  ],
+  "replace": true
+ },
+ "weather.rain": {
+  "sounds": [
+   {
+    "name": "ambient/weather/rain1",
+    "volume": 0.35
+   },
+   {
+    "name": "ambient/weather/rain2",
+    "volume": 0.35
+   },
+   {
+    "name": "ambient/weather/rain3",
+    "volume": 0.35
+   },
+   {
+    "name": "ambient/weather/rain4",
+    "volume": 0.35
+   },
+   {
+    "name": "ambient/weather/rain5",
+    "volume": 0.35
+   },
+   {
+    "name": "ambient/weather/rain6",
+    "volume": 0.35
+   },
+   {
+    "name": "ambient/weather/rain7",
+    "volume": 0.35
+   },
+   {
+    "name": "ambient/weather/rain8",
+    "volume": 0.35
+   }
+  ],
+  "subtitle": "subtitles.weather.rain",
+  "replace": true
+ },
+ "weather.rain.above": {
+  "sounds": [
+   {
+    "name": "ambient/weather/rain1",
+    "volume": 0.35
+   },
+   {
+    "name": "ambient/weather/rain2",
+    "volume": 0.35
+   },
+   {
+    "name": "ambient/weather/rain3",
+    "volume": 0.35
+   },
+   {
+    "name": "ambient/weather/rain4",
+    "volume": 0.35
+   }
+  ],
+  "subtitle": "subtitles.weather.rain",
+  "replace": true
+ }
+}

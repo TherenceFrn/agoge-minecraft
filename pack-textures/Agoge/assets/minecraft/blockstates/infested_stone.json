@@ -1,0 +1,20 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "minecraft:block/agoge_infested_stone"
+   },
+   {
+    "model": "minecraft:block/agoge_infested_stone_mirrored"
+   },
+   {
+    "model": "minecraft:block/agoge_infested_stone",
+    "y": 180
+   },
+   {
+    "model": "minecraft:block/agoge_infested_stone_mirrored",
+    "y": 180
+   }
+  ]
+ }
+}
